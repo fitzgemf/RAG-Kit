@@ -21,7 +21,7 @@
   },
   "chatbot": {
     "type": "cli",
-    "command": "python chatbot.py \"{question}\""
+    "command": "python test-chatbot.py \"{question}\""
   },
   "eval": {
     "questionsFile": "eval/questions.json",

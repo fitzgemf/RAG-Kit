@@ -1,0 +1,8 @@
+src/
+test-project/
+examples/
+*.md
+!README.md
+tsconfig.json
+.git/
+.gitignore

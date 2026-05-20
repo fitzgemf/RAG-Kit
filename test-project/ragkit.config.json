@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "crawl": {
+    "urls": [
+      "https://example.com/docs"
+    ],
+    "maxDepth": 2,
+    "respectRobotsTxt": true,
+    "userAgent": "ragkit-crawler/1.0",
+    "delayMs": 1000
+  },
+  "chunking": {
+    "chunkSize": 1000,
+    "overlap": 200,
+    "strategy": "character"
+  },
+  "llm": {
+    "provider": "anthropic",
+    "model": "claude-3-5-sonnet-20241022",
+    "temperature": 0.3
+  },
+  "chatbot": {
+    "type": "cli",
+    "command": "python chatbot.py \"{question}\""
+  },
+  "eval": {
+    "questionsFile": "eval/questions.json",
+    "outputDir": "eval/results",
+    "parallel": 1,
+    "retryAttempts": 2
+  }
+}

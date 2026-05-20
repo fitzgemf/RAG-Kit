@@ -27,9 +27,25 @@
     "retrieval-augmented-generation",
     "llm",
     "evaluation",
-    "cli"
+    "cli",
+    "testing",
+    "chatbot",
+    "ai",
+    "ml",
+    "crawler",
+    "benchmarking",
+    "qa",
+    "quality-assurance"
   ],
-  "author": "",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/ragkit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-org/ragkit/issues"
+  },
+  "homepage": "https://github.com/your-org/ragkit#readme",
+  "author": "RagKit Contributors",
   "license": "MIT",
   "dependencies": {
     "commander": "^12.0.0",

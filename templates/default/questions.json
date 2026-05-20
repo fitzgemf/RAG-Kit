@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "example-broad-1",
+      "type": "broad",
+      "question": "What are the main features of this product?",
+      "expectedTopics": ["features", "capabilities", "overview"]
+    },
+    {
+      "id": "example-specific-1",
+      "type": "specific",
+      "question": "What is the pricing for the enterprise plan?",
+      "expectedTopics": ["pricing", "enterprise", "cost"],
+      "expectedCitations": ["pricing page", "plans documentation"]
+    },
+    {
+      "id": "example-list-1",
+      "type": "list",
+      "question": "List all the supported authentication methods.",
+      "expectedTopics": ["authentication", "auth methods", "login"]
+    },
+    {
+      "id": "example-followup-1",
+      "type": "followup",
+      "question": "Can you elaborate on the OAuth2 implementation?",
+      "context": "Previous question was about authentication methods",
+      "expectedTopics": ["OAuth2", "authentication", "implementation"]
+    }
+  ]
+}
